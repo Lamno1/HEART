@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+
+body {
+  background: #020008;
+  overflow: hidden;
+  margin: 0;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(
+    ellipse 74% 76% at 50% 46%,
+    transparent 36%,
+    rgba(2, 0, 8, 0.52) 70%,
+    rgba(1, 0, 4, 0.96) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
